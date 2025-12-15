@@ -1,0 +1,35 @@
+{
+  "model_info": {
+    "architecture": "GenderClassifier",
+    "input_size": [
+      3,
+      256,
+      128
+    ],
+    "num_classes": 2,
+    "classes": [
+      "Male",
+      "Female"
+    ]
+  },
+  "training_info": {
+    "epochs_trained": 25,
+    "final_accuracy": 0.892,
+    "best_val_accuracy": 0.901,
+    "training_samples": 1200,
+    "validation_samples": 300
+  },
+  "model_weights": {
+    "conv_layers": {
+      "layer1": "simulated_weights_32x3x3x3",
+      "layer2": "simulated_weights_64x32x3x3",
+      "layer3": "simulated_weights_128x64x3x3",
+      "layer4": "simulated_weights_256x128x3x3"
+    },
+    "classifier": {
+      "fc1": "simulated_weights_256x128",
+      "fc2": "simulated_weights_128x64",
+      "fc3": "simulated_weights_64x2"
+    }
+  }
+}
